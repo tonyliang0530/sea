@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Outfit", "Noto Sans TC", sans-serif;
+    --font-body: "Noto Sans TC", "Outfit", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+  }
+
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes oceanSwimRight {
+  0% {
+    transform: translate3d(-12%, 0px, 0);
+  }
+  50% {
+    transform: translate3d(50vw, -10px, 0);
+  }
+  100% {
+    transform: translate3d(112vw, 4px, 0);
+  }
+}
+
+@keyframes oceanSwimLeft {
+  0% {
+    transform: translate3d(112vw, 0px, 0);
+  }
+  50% {
+    transform: translate3d(50vw, 10px, 0);
+  }
+  100% {
+    transform: translate3d(-15%, -4px, 0);
+  }
+}
+
+@keyframes gentleOceanDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(6px, -10px, 0) rotate(3deg);
+  }
+}
+
+.animate-swim-right {
+  animation: oceanSwimRight 26s linear infinite;
+}
+
+.animate-swim-right-slow {
+  animation: oceanSwimRight 36s linear infinite;
+}
+
+.animate-swim-left {
+  animation: oceanSwimLeft 30s linear infinite;
+}
+
+.animate-ocean-drift {
+  animation: gentleOceanDrift 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

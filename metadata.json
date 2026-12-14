@@ -1,0 +1,8 @@
+{
+  "name": "海洋守護者 Ocean Guardians",
+  "description": "國中海洋保育與海洋廢棄物互動教育平台：包含五大海廢深度教學圖鑑、AI錯題加權課堂驗收挑戰與海廢分類淨灘遊戲。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
